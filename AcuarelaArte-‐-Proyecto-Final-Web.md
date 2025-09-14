@@ -11,9 +11,9 @@ El proyecto simula la perspectiva de un artista intermedio con 1 año de experie
 
 ### Arquitectura Técnica
 
-**Frontend:** HTML5 semántico + CSS3 modular + JavaScript vanilla
-**Metodología:** Mobile-first responsive design
-**Accesibilidad:** WCAG 2.1 compliance
-**Gestión:** GitHub Projects con metodología ágil adaptada
+* **Frontend:** HTML5 semántico + CSS3 modular + JavaScript vanilla
+* **Metodología:** Mobile-first responsive design
+* **Accesibilidad:** WCAG 2.1 compliance
+* **Gestión:** GitHub Projects con metodología ágil adaptada
 
 
